@@ -1,9 +1,24 @@
 # Publications shown on /research and (when `selected: true`) on the homepage.
-# Order: newest first. `lead: true` = first-authored research; everything else
-# appears under "Collaborations". Wrap your own name in ** ** to bold it.
+# Order: newest first within each group. Wrap your own name in ** ** to bold it.
 #
-# Fields: title, authors, venue, year, url (main link), and optional
-# pdf / preprint / code links, summary (shown for lead-author work), selected.
+#   lead: true        -> "Lead-author research"
+#   type: chapter     -> "Book chapters"
+#   (neither)         -> "Collaborations"
+#
+# Fields: title, authors, venue, year, url (main link), and optional tag links
+# pdf / preprint / code / data, plus summary (shown for lead-author work),
+# selected (homepage) and featured (top card on /research).
+
+# ---------- Lead-author research ----------
+
+- title: "The Dutch moral foundations stimulus database: An adaptation and validation of moral vignettes and sociomoral images in a Dutch sample"
+  authors: "**Hopp, F. R.**, Jargow, B., Kouwen, E., & Bakker, B. N."
+  venue: Judgment and Decision Making
+  year: 2024
+  url: https://doi.org/10.1017/jdm.2024.5
+  data: https://osf.io/9gnza/
+  lead: true
+  summary: Dutch adaptations of the Moral Foundations Vignettes and Socio-Moral Image Database, validated with 586 crowd-workers and released with all rating data.
 
 - title: Moral foundations elicit shared and dissociable cortical activation modulated by political ideology
   authors: "**Hopp, F. R.**, Amir, O., Fisher, J. T., Grafton, S., Sinnott-Armstrong, W., & Weber, R."
@@ -55,12 +70,52 @@
   lead: true
   summary: Combining network analysis and NLP to detect moral conflict between characters across 894 movie scripts.
 
+- title: "iCoRe: The GDELT interface for the advancement of communication research"
+  authors: "**Hopp, F. R.**, Schaffer, J., Fisher, J. T., & Weber, R."
+  venue: Computational Communication Research
+  year: 2019
+  url: https://www.aup-online.com/content/journals/10.5117/CCR2019.1.002.HOPP
+  lead: true
+  summary: An easy-to-use web interface that makes the massive GDELT news-event database accessible for theory-driven communication research.
+
 # ---------- Collaborations ----------
+
+- title: "The moral foundations of populist communication: A semantic network analysis of political parties' social media discourse in a multiparty system"
+  authors: "Wickenkamp, A., **Hopp, F. R.**, Hameleers, M., & Bos, L."
+  venue: Social Media + Society
+  year: 2025
+  url: https://doi.org/10.1177/20563051251357271
+
+- title: "The extended Morality as Cooperation Dictionary (eMACD): A crowd-sourced approach via the Moral Narrative Analyzer platform"
+  authors: "Malik, M., Youk, S., **Hopp, F. R.**, Curry, O. S., Cheong, M., Alfano, M., & Weber, R."
+  venue: Communication Methods and Measures
+  year: 2025
+  data: https://osf.io/ay7gj/
+
+- title: Loneliness is positively associated with populist radical right support
+  authors: "Peterson, D., Rooduijn, M., **Hopp, F. R.**, Schumacher, G., & Bakker, B. N."
+  venue: Social Science & Medicine
+  year: 2025
+  url: https://www.sciencedirect.com/science/article/pii/S027795362500005X
+
+- title: Vicarious punishment of moral violations in naturalistic drama narratives predicts cortical synchronization
+  authors: "Weber, R., **Hopp, F. R.**, Eden, A., Fisher, J. T., & Lee, H. E."
+  venue: NeuroImage
+  year: 2024
+  url: https://pubmed.ncbi.nlm.nih.gov/38631616/
+  data: https://openneuro.org/datasets/ds004775
+
+- title: Capturing perspectives of crowdsourced annotators in subjective learning tasks
+  authors: "Mokhberian, N., Marmarelis, M. G., **Hopp, F. R.**, Basile, V., Morstatter, F., & Lerman, K."
+  venue: Proceedings of NAACL 2024
+  year: 2024
+  url: https://aclanthology.org/2024.naacl-long.407/
+  pdf: https://aclanthology.org/2024.naacl-long.407.pdf
 
 - title: "Measures of argument strength: A computational, large-scale analysis of effective persuasion in real-world debates"
   authors: "Youk, S., Malik, M., Chen, Y., **Hopp, F. R.**, & Weber, R."
   venue: Communication Methods and Measures
-  year: In press
+  year: 2023
 
 - title: Cognitive and perceptual load have opposing effects on brain network efficiency and behavioural variability in ADHD
   authors: "Fisher, J. T., **Hopp, F. R.**, & Weber, R."
@@ -92,6 +147,14 @@
   year: 2022
   pdf: https://www.frontiersin.org/articles/10.3389/fnimg.2022.953215/full
 
+- title: Noise audits improve moral foundation classification
+  authors: "Mokhberian, N., **Hopp, F. R.**, Harandizadeh, B., Morstatter, F., & Lerman, K."
+  venue: Proceedings of IEEE/ACM ASONAM 2022
+  year: 2022
+  url: https://dblp.org/rec/conf/asunam/MokhberianHHML22
+  preprint: https://arxiv.org/abs/2210.07415
+  code: https://github.com/negar-mokhberian/noise-audits
+
 - title: "Representations of racial minorities in popular movies: A content-analytic synergy of computer vision and network science"
   authors: "Malik, M., **Hopp, F. R.**, & Weber, R."
   venue: Computational Communication Research
@@ -120,6 +183,13 @@
   venue: Media and Communication
   year: 2019
   pdf: https://www.cogitatiopress.com/mediaandcommunication/article/download/2388/2388
+
+- title: "Extracting latent moral information from text narratives: Relevance, challenges, and solutions"
+  authors: "Weber, R., Mangus, J. M., Huskey, R., **Hopp, F. R.**, Amir, O., Swanson, R., Gordon, A., Khooshabeh, P., Hahn, L., & Tamborini, R."
+  venue: Communication Methods and Measures
+  year: 2018
+  url: https://doi.org/10.1080/19312458.2018.1447656
+  pdf: /publications/weber2018.pdf
 
 - title: "Taking messages into the magnet: Method–theory synergy in communication neuroscience"
   authors: "Weber, R., Fisher, J. T., **Hopp, F. R.**, & Lonergan, C."
@@ -150,3 +220,42 @@
   venue: Mass Communication and Society
   year: 2014
   pdf: /publications/roth2014.pdf
+
+# ---------- Book chapters ----------
+
+- title: Moral appeals
+  authors: "**Hopp, F. R.**, & Bos, L."
+  venue: Encyclopedia of Political Communication
+  year: Forthcoming
+  type: chapter
+
+- title: Neurobiological measures
+  authors: "**Hopp, F. R.**, & Bakker, B. N."
+  venue: Media Exposure and Neurobiological Theories & Methods
+  year: 2024
+  type: chapter
+
+- title: Populist moralization of foreign policy issues
+  authors: "Bos, L., **Hopp, F. R.**, & Sheets, P."
+  venue: "In C. Lacatus, G. Löfflmann, & G. Maibauer (Eds.), Populism, Political Communication and Performative Leadership in International Politics"
+  year: 2023
+  type: chapter
+
+- title: Media entertainment, flow experiences, and the synchronization of audiences
+  authors: "Fisher, J. T., Lonergan, C., **Hopp, F. R.**, & Weber, R."
+  venue: "In P. Vorderer & C. Klimmt (Eds.), Oxford Handbook of Entertainment Theory"
+  year: 2022
+  type: chapter
+
+- title: "The Moral Narrative Analyzer (MoNA): A platform for extracting moral emotions and conflict from messages at scale"
+  authors: "Weber, R., **Hopp, F. R.**, & Fisher, J. T."
+  venue: Neuromarketing Yearbook 2020 (NMSBA)
+  year: 2020
+  type: chapter
+  pdf: /publications/122.Chapter.Weber_Hopp_Fisher.NeuroYearbook_MoNA.pdf
+
+- title: The state-of-the-art and future of fMRI methodology in communication research
+  authors: "**Hopp, F. R.**, & Weber, R."
+  venue: "In R. Weber & K. Floyd (Eds.), Handbook of Communication Science and Biology. Routledge"
+  year: 2020
+  type: chapter

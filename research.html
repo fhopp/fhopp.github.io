@@ -6,7 +6,7 @@ wide: true
 
 <section class="page-intro">
   <h1>Research</h1>
-  <p>Peer-reviewed journal articles, newest first. For citation counts and preprints, see my <a href="https://scholar.google.com/citations?user=JHcPqTAAAAAJ">Google Scholar profile</a>.</p>
+  <p>Peer-reviewed articles and book chapters, newest first. For citation counts and preprints, see my <a href="https://scholar.google.com/citations?user=JHcPqTAAAAAJ">Google Scholar profile</a>.</p>
 </section>
 
 {% assign featured = site.data.publications | where: "featured", true | first %}
@@ -38,8 +38,22 @@ wide: true
 
 <section class="section">
   <div class="section-head"><h2>Collaborations</h2></div>
-  {% assign collab = site.data.publications | where_exp: "p", "p.lead != true" %}
+  {% assign collab = site.data.publications | where_exp: "p", "p.lead != true" | where_exp: "p", "p.type != 'chapter'" %}
   {% assign groups = collab | group_by: "year" %}
+  {% for g in groups %}
+  <div class="year-group">
+    <span class="year-label">{{ g.name }}</span>
+    <div class="year-entries">
+      {% for p in g.items %}{% include pub-entry.html pub=p %}{% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Book chapters</h2></div>
+  {% assign chapters = site.data.publications | where: "type", "chapter" %}
+  {% assign groups = chapters | group_by: "year" %}
   {% for g in groups %}
   <div class="year-group">
     <span class="year-label">{{ g.name }}</span>

@@ -1,0 +1,53 @@
+---
+layout: default
+title: Research
+wide: true
+---
+
+<section class="page-intro">
+  <h1>Research</h1>
+  <p>Peer-reviewed journal articles, newest first. For citation counts and preprints, see my <a href="https://scholar.google.com/citations?user=JHcPqTAAAAAJ">Google Scholar profile</a>.</p>
+</section>
+
+{% assign featured = site.data.publications | where: "featured", true | first %}
+{% if featured %}
+<a class="featured" href="{{ featured.url }}">
+  <div class="featured-img"><img src="{{ '/assets/img/nhb_cover.jpg' | relative_url }}" alt="Nature Human Behaviour cover featuring the article" width="800" height="1062"></div>
+  <div class="featured-body">
+    <p class="eyebrow">Featured · {{ featured.venue }} · {{ featured.year }}</p>
+    <h2>{{ featured.title }}</h2>
+    <p>{{ featured.summary }}</p>
+    <span class="entry-meta">{{ featured.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+  </div>
+</a>
+{% endif %}
+
+<section class="section">
+  <div class="section-head"><h2>Lead-author research</h2></div>
+  {% assign lead = site.data.publications | where: "lead", true | where_exp: "p", "p.featured != true" %}
+  {% assign groups = lead | group_by: "year" %}
+  {% for g in groups %}
+  <div class="year-group">
+    <span class="year-label">{{ g.name }}</span>
+    <div class="year-entries">
+      {% for p in g.items %}{% include pub-entry.html pub=p summary=true %}{% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Collaborations</h2></div>
+  {% assign collab = site.data.publications | where_exp: "p", "p.lead != true" %}
+  {% assign groups = collab | group_by: "year" %}
+  {% for g in groups %}
+  <div class="year-group">
+    <span class="year-label">{{ g.name }}</span>
+    <div class="year-entries">
+      {% for p in g.items %}{% include pub-entry.html pub=p %}{% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<p class="copyright-note">Electronic versions are provided for timely dissemination of academic work for individual, noncommercial use. Copyright resides with the respective copyright holders; files may not be reposted without permission.</p>

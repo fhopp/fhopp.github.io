@@ -1,3 +1,10 @@
-theme: jekyll-theme-slate
 title: Frederic R. Hopp
-show_downloads: false
+description: Juniorprofessor for Big Data in Psychology at the Leibniz Institute for Psychology (ZPID). Moral psychology, neuroimaging, and large language models.
+url: https://fhopp.github.io
+lang: en
+email: fhopp@leibniz-psychology.org
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - .idea
+  - "*.docx"

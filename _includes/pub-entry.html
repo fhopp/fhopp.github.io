@@ -1,0 +1,13 @@
+{% assign p = include.pub %}
+<div class="entry">
+  {% if p.url %}<a class="entry-title" href="{{ p.url }}">{{ p.title }}</a>{% else %}<span class="entry-title">{{ p.title }}</span>{% endif %}
+  <span class="entry-meta">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }} · <em>{{ p.venue }}</em></span>
+  {% if include.summary and p.summary %}<p class="entry-summary">{{ p.summary }}</p>{% endif %}
+  {% if p.pdf or p.preprint or p.code %}
+  <span class="tags">
+    {% if p.pdf %}<a class="tag" href="{{ p.pdf }}">PDF</a>{% endif %}
+    {% if p.preprint %}<a class="tag" href="{{ p.preprint }}">Preprint</a>{% endif %}
+    {% if p.code %}<a class="tag" href="{{ p.code }}">Code</a>{% endif %}
+  </span>
+  {% endif %}
+</div>

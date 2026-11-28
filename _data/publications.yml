@@ -1,0 +1,152 @@
+# Publications shown on /research and (when `selected: true`) on the homepage.
+# Order: newest first. `lead: true` = first-authored research; everything else
+# appears under "Collaborations". Wrap your own name in ** ** to bold it.
+#
+# Fields: title, authors, venue, year, url (main link), and optional
+# pdf / preprint / code links, summary (shown for lead-author work), selected.
+
+- title: Moral foundations elicit shared and dissociable cortical activation modulated by political ideology
+  authors: "**Hopp, F. R.**, Amir, O., Fisher, J. T., Grafton, S., Sinnott-Armstrong, W., & Weber, R."
+  venue: Nature Human Behaviour
+  year: 2023
+  url: https://www.nature.com/articles/s41562-023-01693-8
+  lead: true
+  selected: true
+  featured: true
+  summary: Each moral foundation recruits domain-general mechanisms of social cognition, but also has a dissociable neural signature that is malleable by sociomoral experience.
+
+- title: "The extended Moral Foundations Dictionary (eMFD): Development and applications of a crowd-sourced approach to extracting moral intuitions from text"
+  authors: "**Hopp, F. R.**, Fisher, J. T., Cornell, D., Huskey, R., & Weber, R."
+  venue: Behavior Research Methods
+  year: 2021
+  url: https://link.springer.com/article/10.3758/s13428-020-01433-0
+  lead: true
+  selected: true
+  summary: A dictionary for extracting moral content from text, built from annotations by a large crowd of human coders. Featured by the Psychonomic Society.
+
+- title: Reflections on extracting moral foundations from media content
+  authors: "**Hopp, F. R.**, & Weber, R."
+  venue: Communication Monographs
+  year: 2021
+  url: https://www.tandfonline.com/doi/full/10.1080/03637751.2021.1963513
+  lead: true
+  summary: A commentary on how methodological decisions affect the validity of moral content analyses.
+
+- title: "Rejoinder: How methodological decisions impact the validity of moral content analyses"
+  authors: "**Hopp, F. R.**, & Weber, R."
+  venue: Communication Monographs
+  year: 2021
+  lead: true
+
+- title: "Dynamic transactions between news frames and sociopolitical events: An integrative, hidden Markov model approach"
+  authors: "**Hopp, F. R.**, Fisher, J. T., & Weber, R."
+  venue: Journal of Communication
+  year: 2020
+  url: https://academic.oup.com/joc/article/70/3/335/5855533
+  lead: true
+  selected: true
+  summary: Hidden Markov models over 3.5 million news records reveal latent states of moral framing that forecast future news and events.
+
+- title: A graph-learning approach for detecting moral conflict in movie scripts
+  authors: "**Hopp, F. R.**, Fisher, J. T., & Weber, R."
+  venue: Media and Communication
+  year: 2020
+  url: https://www.cogitatiopress.com/mediaandcommunication/article/view/3155/3155
+  lead: true
+  summary: Combining network analysis and NLP to detect moral conflict between characters across 894 movie scripts.
+
+# ---------- Collaborations ----------
+
+- title: "Measures of argument strength: A computational, large-scale analysis of effective persuasion in real-world debates"
+  authors: "Youk, S., Malik, M., Chen, Y., **Hopp, F. R.**, & Weber, R."
+  venue: Communication Methods and Measures
+  year: In press
+
+- title: Cognitive and perceptual load have opposing effects on brain network efficiency and behavioural variability in ADHD
+  authors: "Fisher, J. T., **Hopp, F. R.**, & Weber, R."
+  venue: Network Neuroscience
+  year: 2023
+  pdf: https://direct.mit.edu/netn/article/doi/10.1162/netn_a_00336/117485/Cognitive-and-Perceptual-Load-Have-Opposing
+
+- title: Uncovering the structure of media multitasking using network analytic techniques
+  authors: "Fisher, J. T., **Hopp, F. R.**, Chen, Y., & Weber, R."
+  venue: Computers in Human Behavior
+  year: 2023
+  preprint: https://osf.io/upez3/download
+
+- title: "First aid in the pocket: The psychosocial benefits of smartphones in self-threatening situations"
+  authors: "Schneider, F. M., Rieger, D., & **Hopp, F. R.**"
+  venue: Computers in Human Behavior
+  year: 2023
+  preprint: https://psyarxiv.com/z4psm/download
+
+- title: Mapping attention across multiple media tasks
+  authors: "Fisher, J. T., **Hopp, F. R.**, & Weber, R."
+  venue: Media Psychology
+  year: 2022
+  preprint: https://mediarxiv.org/txfka/download
+
+- title: "Reproducing FSL's fMRI data analysis via Nipype: Relevance, challenges, and solutions"
+  authors: "Chen, Y., **Hopp, F. R.**, Malik, M., Wang, P. T., Woodman, K., Youk, S., & Weber, R."
+  venue: Frontiers in Neuroimaging
+  year: 2022
+  pdf: https://www.frontiersin.org/articles/10.3389/fnimg.2022.953215/full
+
+- title: "Representations of racial minorities in popular movies: A content-analytic synergy of computer vision and network science"
+  authors: "Malik, M., **Hopp, F. R.**, & Weber, R."
+  venue: Computational Communication Research
+  year: 2022
+  pdf: https://computationalcommunication.org/ccr/article/download/106/45
+
+- title: Does regional variation in pathogen prevalence predict the moralization of language in COVID-19 news?
+  authors: "Malik, M., **Hopp, F. R.**, Chen, Y., & Weber, R."
+  venue: Journal of Language and Social Psychology
+  year: 2021
+
+- title: Exposure to serial audiovisual narratives increases empathy via vicarious interactions
+  authors: "Rohm, S., **Hopp, F. R.**, & Smit, E."
+  venue: Media Psychology
+  year: 2021
+  pdf: https://www.tandfonline.com/doi/full/10.1080/15213269.2021.1879654
+
+- title: A practical introduction to network neuroscience for communication researchers
+  authors: "Fisher, J. T., **Hopp, F. R.**, & Weber, R."
+  venue: Communication Methods and Measures
+  year: 2020
+  pdf: https://osf.io/4txuf/download?format=pdf
+
+- title: Modality-specific effects of perceptual load in multimedia processing
+  authors: "Fisher, J. T., **Hopp, F. R.**, & Weber, R."
+  venue: Media and Communication
+  year: 2019
+  pdf: https://www.cogitatiopress.com/mediaandcommunication/article/download/2388/2388
+
+- title: "Taking messages into the magnet: Method–theory synergy in communication neuroscience"
+  authors: "Weber, R., Fisher, J. T., **Hopp, F. R.**, & Lonergan, C."
+  venue: Communication Monographs
+  year: 2018
+  pdf: /publications/weber2017.pdf
+
+- title: "“I don't care about politics, I just like that guy!” Affective disposition and political attributes in information processing of political talk shows"
+  authors: "Weinmann, C., Roth, F. S., Schneider, F. M., Krämer, T., **Hopp, F. R.**, Bindl, M. J., & Vorderer, P."
+  venue: International Journal of Communication
+  year: 2017
+  pdf: /publications/weinmann2017.pdf
+
+- title: "Social media ostracism: The effects of being excluded online"
+  authors: "Schneider, F. M., Zwillich, B., Bindl, M. J., **Hopp, F. R.**, Reich, S., & Vorderer, P."
+  venue: Computers in Human Behavior
+  year: 2017
+  pdf: /publications/schneider2017.pdf
+
+- title: "Curving entertainment: The curvilinear relationship between hedonic and eudaimonic entertainment experiences while watching a political talk show and its implications for information processing"
+  authors: "Roth, F. S., Weinmann, C., Schneider, F. M., **Hopp, F. R.**, Bindl, M. J., & Vorderer, P."
+  venue: Psychology of Popular Media Culture
+  year: 2017
+  pdf: /publications/roth2017.pdf
+
+- title: "Seriously entertained: Antecedents and consequences of hedonic and eudaimonic entertainment experiences with political talk shows on TV"
+  authors: "Roth, F. S., Weinmann, C., Schneider, F. M., **Hopp, F. R.**, & Vorderer, P."
+  venue: Mass Communication and Society
+  year: 2014
+  pdf: /publications/roth2014.pdf

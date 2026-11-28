@@ -1,0 +1,67 @@
+---
+layout: default
+wide: true
+---
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Juniorprofessor · Big Data in Psychology</p>
+    <h1>How morality shapes the way we communicate, judge, and decide.</h1>
+    <p class="lead">I lead the <a href="https://leibniz-psychology.org/forschung-am-zpid/big-data-in-psychology/moral-computing-lab">Moral Computing Lab</a> at the Leibniz Institute for Psychology (ZPID). My work combines functional neuroimaging, natural language processing, machine learning, and large-scale behavioral experiments to study how moral judgments arise in the brain — and how large language models align with them.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{{ '/cv_hopp.pdf' | relative_url }}">Download CV</a>
+      <a class="btn" href="{{ '/research' | relative_url }}">See publications</a>
+    </div>
+    {% include social.html %}
+  </div>
+  <div class="hero-photo">
+    <img src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Portrait of Frederic R. Hopp" width="600" height="643">
+  </div>
+</section>
+
+<dl class="facts">
+  <div><dt>Now</dt><dd>Leibniz Institute for Psychology (ZPID) &amp; Universität Trier</dd></div>
+  <div><dt>Previously</dt><dd>Assistant Professor, University of Amsterdam</dd></div>
+  <div><dt>PhD</dt><dd>Communication, UC Santa Barbara</dd></div>
+</dl>
+
+<section class="section">
+  <div class="section-head"><h2>Research themes</h2></div>
+  <div class="themes">
+    <article class="card">
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a3 3 0 0 0-3-1z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/></svg>
+      <h3>The moral brain</h3>
+      <p>How neural activation patterns give rise to moral decisions — decoding moral foundations from whole-brain fMRI.</p>
+    </article>
+    <article class="card">
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+      <h3>Machines &amp; morality</h3>
+      <p>How large language models represent moral content and align with humans' moral judgments.</p>
+    </article>
+    <article class="card">
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg>
+      <h3>Moral communication</h3>
+      <p>How morality permeates messages and media, and how moralized content motivates behavior — measured at scale with NLP.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Selected publications</h2>
+    <a href="{{ '/research' | relative_url }}">All publications →</a>
+  </div>
+  <ul class="pub-list">
+    {% assign selected = site.data.publications | where: "selected", true %}
+    {% for p in selected %}
+    <li>
+      <a class="pub-row" href="{{ p.url }}">
+        <span class="pub-year">{{ p.year }}</span>
+        <span><span class="pub-title">{{ p.title }}</span><span class="pub-venue">{{ p.venue }}</span></span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<p class="personal">Outside research, I play guitar and piano, do endurance sports, hike, brew coffee, and read a lot — follow along on <a href="https://www.goodreads.com/user/show/112029473-frederic-hopp">Goodreads</a>.</p>

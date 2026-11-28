@@ -1,82 +1,36 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
-<link rel="stylesheet" href="https://fhopp.github.io/css/academicons.min.css"/>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" href="{{ '/assets/fonts/inter-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {% seo %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="nav-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <ul class="nav-links">
+        <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a></li>
+        <li><a href="{{ '/research' | relative_url }}"{% if page.url contains '/research' %} aria-current="page"{% endif %}>Research</a></li>
+        <li><a href="{{ '/cv_hopp.pdf' | relative_url }}">CV</a></li>
+        <li><a href="mailto:{{ site.email }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <head>
-    <meta charset='utf-8'>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width,maximum-scale=2">
-    <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.0/css/all.css" integrity="sha384-aOkxzJ5uQz7WBObEZcHvV5JvRW3TUc2rNPA7pe3AwnsUohiw1Vj2Rgx2KSOkF5+h" crossorigin="anonymous">
+  <main id="main" class="container{% unless page.wide %} prose{% endunless %}">
+    {{ content }}
+  </main>
 
-{% seo %}
-  </head>
-
-  <body>
-
-    <!-- HEADER -->
-    <div id="header_wrap" class="outer">
-        <header class="inner">
-
-          <div class="image-cropper">
-             <div class="rounded"></div>
-          </div>
-
-            <h4 class=headlineText id="project_title">{{ site.title | default: site.github.repository_name }} </h4>
-
-
-          <div   style="text-align: center;">
-            <a   class="tablinks" style="margin: 2em; color:white; font-weight:bold" onclick="openCity(event, 'About')" href="https://fhopp.github.io">About</a>
-            <a   style="margin: 1em; color:white" >•</a>
-            <a   class="tablinks" style="margin: 2em; color:white; font-weight:bold" onclick="openCity(event, 'Research')" href="https://fhopp.github.io/research">Research</a>
-            <a   style="margin: 1em; color:white" >•</a>
-            <a   class="tablinks" style="margin: 2em; color:white; font-weight:bold" onclick="openCity(event, 'CV')" href="https://fhopp.github.io/cv_hopp.pdf">CV</a>
-         </div>
-
-        </header>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+      {% include social.html %}
     </div>
-
-    <!-- MAIN CONTENT -->
-    <div id="main_content_wrap" class="outer">
-      <section id="main_content" class="inner">
-        {{ content }}
-      </section>
-    </div>
-
-    <!-- FOOTER  -->
-    <div id="footer_wrap" class="outer">
-      <footer class="inner">
-        <ul class="centerLinks socialIcons">
-            <li style="display:inline-block">
-                <a href="https://bsky.app/profile/fhopp.bsky.social"><img class=icons src="/symbols/twitter.png"></a>
-            </li>
-            <li style="display:inline-block">
-                <a href="https://scholar.google.com/citations?user=JHcPqTAAAAAJ&hl=de"><img class=icons src="/symbols/google-scholar.png"></a>
-            </li>
-            <li style="display:inline-block">
-                <a href="https://github.com/fhopp"><img class=icons src="/symbols/github.png"></a>
-            </li>
-            <li style="display:inline-block">
-                <a href="mailto:fhopp@leibniz-psychology.org"><img class=icons src="/symbols/email.png"></a>
-            </li>
-        </ul>
-
-          <p class="footerText subP">Feel free to reach out <br>fhopp[at]leibniz-psychology.org</p>
-
-      </footer> 
-    </div>
-
-    <script>
-function openCity(evt, cityName) {
-    var i, tablinks;
-    tablinks = document.getElementsByClassName("tablinks");
-    for (i = 0; i < tablinks.length; i++) {
-        tablinks[i].className = tablinks[i].className.replace(" active", "");
-    }
-    document.getElementById(cityName).style.display = "block";
-    evt.currentTarget.className += " active";
-}
-    </script>
-  </body>
+  </footer>
+</body>
 </html>

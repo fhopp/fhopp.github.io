@@ -11,6 +11,12 @@
 
 # ---------- Lead-author research ----------
 
+- title: "Disposition theories of narrative processing: A neurophysiological perspective"
+  authors: "**Hopp, F. R.**, Fisher, J. T., & Weber, R."
+  venue: Communication Theory
+  year: In press
+  lead: true
+
 - title: "The Dutch moral foundations stimulus database: An adaptation and validation of moral vignettes and sociomoral images in a Dutch sample"
   authors: "**Hopp, F. R.**, Jargow, B., Kouwen, E., & Bakker, B. N."
   venue: Judgment and Decision Making
@@ -79,6 +85,36 @@
   summary: An easy-to-use web interface that makes the massive GDELT news-event database accessible for theory-driven communication research.
 
 # ---------- Collaborations ----------
+
+- title: "Morale in political campaigning: Are political candidates' moral concerns coherent with their campaign rhetoric?"
+  authors: "Oschatz, C., & **Hopp, F. R.**"
+  venue: Political Communication
+  year: In press
+
+- title: Narrative character networks are associated with storytelling success
+  authors: "Gong, X., Eden, A., **Hopp, F. R.**, Wolfe, A., & Grizzard, M."
+  venue: Human Communication Research
+  year: In press
+  preprint: https://doi.org/10.31234/osf.io/6c5gv_v1
+
+- title: "Validation of the Moral Foundations Questionnaire-2 (MFQ-2) in Germany: Psychometric properties and associations with political ideology, religiosity, and personality"
+  authors: "Musa, N. S., Müller, S. M., & **Hopp, F. R.**"
+  venue: PLOS ONE
+  year: 2026
+  url: https://doi.org/10.1371/journal.pone.0345599
+
+- title: "The structure and correlates of societal threat perceptions: A network approach"
+  authors: "Bomm, L. C., Schumacher, G., **Hopp, F. R.**, & Bakker, B. N."
+  venue: Social Psychological Bulletin
+  year: 2026
+  url: https://doi.org/10.32872/spb.16661
+  pdf: https://spb.psychopen.eu/index.php/spb/article/download/16661/16661.pdf
+
+- title: Moral foundation measurements fail to converge on multilingual party manifestos
+  authors: "Stecker, M., & **Hopp, F. R.**"
+  venue: Political Analysis
+  year: 2025
+  url: https://www.cambridge.org/core/product/0283BE5BA7711C182FC33989681EC6A7
 
 - title: "The moral foundations of populist communication: A semantic network analysis of political parties' social media discourse in a multiparty system"
   authors: "Wickenkamp, A., **Hopp, F. R.**, Hameleers, M., & Bos, L."
@@ -226,14 +262,15 @@
 - title: Moral appeals
   authors: "**Hopp, F. R.**, & Bos, L."
   venue: Encyclopedia of Political Communication
-  year: Forthcoming
+  year: 2025
   type: chapter
 
 - title: Neurobiological measures
   authors: "**Hopp, F. R.**, & Bakker, B. N."
-  venue: Media Exposure and Neurobiological Theories & Methods
+  venue: "In P. Neijens, T. Araujo, J. Möller, & C. H. de Vreese (Eds.), Measuring Exposure and Attention to Media and Communication"
   year: 2024
   type: chapter
+  pdf: https://pure.uva.nl/ws/files/248979713/Neurobiological_Measures.pdf
 
 - title: Populist moralization of foreign policy issues
   authors: "Bos, L., **Hopp, F. R.**, & Sheets, P."
